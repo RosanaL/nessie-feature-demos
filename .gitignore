@@ -1,0 +1,6 @@
+.build/
+*.sqlite
+*.sqlite-*
+tokens.env
+sample/
+.DS_Store
